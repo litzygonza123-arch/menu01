@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #cce0ff; /* azul clarito suave */
+}
+
+/* Bordes azul oscuro */
+header, nav, section, article, aside, footer, .contenedor{
+    border: 3px solid #003366;
+    margin: 5px;
+}
+
+/* Header */
+header{
+    padding: 15px;
+    background:#497D15
+}
+
+nav{
+    padding: 10px;
+     background:#62748E
+}
+
+/* Seccion 1 */
+.seccion1{
+    padding: 20px;
+    background:#EC253F
+
+}
+
+
+/* Seccion 2 (izquierda) */
+.seccion2{
+    padding: 10px;
+    display: flex;
+    background:#FF8904
+}
+
+/*  */
+.contenedor1{
+    padding: 10px;
+    width: 70%;
+     background:#21BCFF
+}
+
+
+/* Articulos */
+article{
+    height: 120px;
+    margin-bottom: 10px;
+    padding: 10px;
+     background:#FFD230
+
+}
+
+/* Aside (derecha) */
+aside{
+    width:350px;
+        height: 100%;
+    padding: 10px;
+    background:#9AE630
+}
+
+/* Footer */
+footer{
+    height: 20px;
+    padding: 20px;
+    background:#9810FA
+}
+
+/*aplico ancho al menu "Encabezado"*/
+nav{ 
+    padding:15px;
+    background: #FF6467
+} 
+
